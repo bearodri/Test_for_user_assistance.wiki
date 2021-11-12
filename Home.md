@@ -14,11 +14,12 @@ The home work was to create a repository on Github and a page on GitHub Wiki.
 8. Create a TOC (table of contents) for a large Wiki page.
 9. Create a link to a YouTube video. 
 
-| Here's a column | Here's a second column | 
+| Here's a column | This is a table | 
 --- | ---
 | What is | Love ? |
 | Baby | Don't hurt me |
 | Don't hurt me  | No more |
+
 
 
 
