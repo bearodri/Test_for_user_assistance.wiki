@@ -15,7 +15,7 @@ The home work was to create a repository on Github and a page on GitHub Wiki.
 9. Create a link to a YouTube video. 
 
 | Here's a column | Here's a second column | 
---- | --- | ---
+--- | ---
 | What is | Love ? |
 | Baby | Don't hurt me |
 | Don't hurt me  | No more |
