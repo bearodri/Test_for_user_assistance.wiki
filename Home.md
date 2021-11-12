@@ -14,14 +14,16 @@ The homework was to create a repository on Github and a page on GitHub Wiki.
 8. Create a TOC (table of contents) for a large Wiki page.
 9. Create a link to a YouTube video. 
 
+### Types of homework
 
+The U.S. Department of Education describes four common types of homework: practice, preparatory, extension and integration. 
 
-| Here's a column | This is a table | 
+| Type of homework | Description | 
 --- | ---
-| What is | Love ? |
-| Baby | Don't hurt me |
-| Don't hurt me  | No more |
-
+| Practice | Practice homework is the most common type you’ll see come home. It is intended to bolster classroom learning and help students master specific skills. So, just as the name implies, the key to success with this type of homework is to keep practicing. |
+| Preparatory | Like it sounds, preparatory homework introduces concepts and ideas that will be covered in class in the near future. Common preparatory homework examples include learning vocabulary or reading a textbook chapter before the content is to be discussed the next day. |
+| Extension | Extension homework is often assigned when teachers want to challenge a student with opportunities to apply what they have learned to something new.|
+|Integration| Integration homework requires students to apply different skills to a single task (e.g. book reports or larger projects).|
 
 
 ![Keep Calm](https://github.com/bearodri/Test_for_user_assistance/blob/main/133810776-keep-calm-and-do-your-homework-171_51114605_std.png)
@@ -33,6 +35,7 @@ The homework was to create a repository on Github and a page on GitHub Wiki.
 # Table of Contents
 1. [My Homework](#My-Homework)
 2. [Instructions](#instructions)
+3. [Types of homework](#types-of-homework)
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=mUeZDu9rBH8"> 
