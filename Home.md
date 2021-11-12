@@ -14,15 +14,21 @@ The homework was to create a repository on Github and a page on GitHub Wiki.
 8. Create a TOC (table of contents) for a large Wiki page.
 9. Create a link to a YouTube video. 
 
+
+
 | Here's a column | This is a table | 
 --- | ---
 | What is | Love ? |
 | Baby | Don't hurt me |
 | Don't hurt me  | No more |
 
+
+
 ![Keep Calm](https://github.com/bearodri/Test_for_user_assistance/blob/main/133810776-keep-calm-and-do-your-homework-171_51114605_std.png)
 
 [beatrizazularguello@gmail.com](mailto:beatrizazularguello@gmail.com)
+
+
 
 # Table of Contents
 1. [My Homework](#My-Homework)
